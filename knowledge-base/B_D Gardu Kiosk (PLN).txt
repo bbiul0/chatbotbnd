@@ -1,0 +1,74 @@
+# PRODUK B&D: GARDU KIOSK
+
+CERTIFICATIONS
+LMK
+TÜV Rheinland CERTIFIED
+Management System: ISO 9001:2015, ISO 14001:2015, ISO 45001:2018
+www.tuv.com ID 9105063643
+
+DESKRIPSI PRODUK
+GARDU KIOSK
+Merupakan paket solusi yang terdiri dari transformator, switchgear MV, dan LV. Tersedia kapasitas hingga 630 KVA.
+
+KEUNGGULAN
+• Knock Down System
+• Enclosure IP 34
+• Dimensi Lebih Kecil Dibandingkan Gardu Beton
+• Kapasitas Transformator Hingga 630 KVA
+• LV Panel Up to 6 Cabang
+• Dilengkapi Instrumentasi Pengukuran
+
+KOMPONEN UTAMA (VISUAL)
+- Tampak Atas
+- Tampak Depan
+- Tampak Samping
+- Medium Voltage (MV) Panel
+- Transformator Up to 630 kVA
+- Low Voltage (LV) Panel
+
+SPESIFIKASI TEKNIS GARDU KIOSK Up to 630kVA
+(Draf SPLN D3.029-3:2018)
+
+| NO | URAIAN / SPESIFIKASI | JUMLAH / SATUAN |
+| :--- | :--- | :--- |
+| **1** | **HV PANEL** | |
+| 1.1 | Incoming dan Outgoing (Arus Pengenal Min 630 A) | 2 buah |
+| 1.2 | Protection (Arus Pengenal Min 630 A) | 1 buah |
+| **2** | **PERANGKAT HUBUNG BAGI TEGANGAN RENDAH (PHB-TR)** | |
+| 2.1 | Saklar Utama MCCB 1000A/400V | 1 buah |
+| 2.2 | Current Transfomer CT 220/380 V (1000/5A, Kelas 0.5) (1-6 dilengkapi pengaman Fuse Switch Disconnector| 3 buah |
+| 2.3 | Proteksi Sirkit Keluaran  with Fuse) / DIN NH2 400A - NH Fuse 200A Size 2  | 1-6 buah |
+| 2.4 | Pilot Lamp Tanda R, S, T (Merah, Kuning, Hijau) | 3 buah |
+| 2.5 | Amperemeter (Amperemeter Analog 1000/5A) | 1 buah |
+| 2.6 | Voltmeter (Voltmeter Analog 0-500V) | 1 buah |
+| **3** | **1 (SATU) UNIT TRAFO**|
+| 3.1 | SPLN: D3.029-3-2018 | |
+| 3.2 | Fase: 3 | |
+| 3.3 | Daya: Up to 630 KVA | |
+| 3.4 | Frekuensi: 50 Hz | |
+| 3.5 | Tegangan Primer: 20.000V | |
+| 3.6 | Tegangan Sekunder: 400 V | |
+| 3.7 | Vektor Grup: Dyn5 | |
+| 3.9 | Tegangan Uji Terapan: 50 kV | |
+| 3.10 | Tap Changer (7 Tap) <br> (21 kV; 20,5 kV; 20 kV; 19,5 kV; 19 kV; 18,5 kV; 18 kV
+| 3.11 | Penyadapan Di Sisi Primer:  +2 x 2.5%; -4 x 2.5%) | |
+| 3.12 | Tipe Minyak: Minyak Mineral Kelas 1 Sesuai IEC 296 | |
+| 3.13 | Plug In HV Bushing: 24 kV, 250 A | |
+| 3.14 | Porcelain LV Bushing: 1 kV, 1000A | |
+| **4** | **KOMPARTEMEN GARDU KIOS** | **1 UNIT** |
+| 4.1 | Dimensi Total: 3200 x 2640 x 2407 mm | |
+| 4.2 | Berat Total: 4770 kg | |
+| 4.3 | Main Frame: UNP 125 x 65 x 65 x 6T (Hotdip Galvanize)
+| 4.4 | Base Plate:   Plat SS400 Thickness 4mm (Hotdip Galvanize) | |
+| 4.5 | Enclosure: Plat SPHC Thickness 3mm (Galvanize) | |
+| 4.6 | IP: 34 | |
+| 4.7 | Color: BS381 C632 (Admiral Grey) | |
+| **5** | **KABEL TEGANGAN MENENGAH 20 kV** | **1 UNIT** |
+| 5.1 |  Jenis: XLPE (Cu) N2XSY 
+| 5.2 | Core: Single Core | |
+| 5.3 | Dimensi: 3 x 1C x 35 mm2 | |
+| **6** | **KABEL TEGANGAN RENDAH 400V** | **1 UNIT** |
+| 6.1 | Jenis: NYY (Cu) | |
+| 6.2 |Core: Single Core 
+| 6.3 | Dimensi: 4 x 10 x 240 mm2 | |
+

@@ -1,0 +1,119 @@
+B&D TRANSFORMER's Company Profile (as of 2022)
+Simply Reliable
+
+TÜV Rheinland CERTIFIED
+Management System: ISO 9001:2015, ISO 14001:2015, ISO 45001:2018
+www.tuv.com ID 9105063643
+
+ABOUT US
+PT. BAMBANG DJAJA is a National Transformer Manufacturer company in Indonesia, established since 1985 in Surabaya, started by design and manufacture of oil immersed distribution transformers using B&D trademark, serving domestic and international market.
+
+CONTINUOUS IMPROVEMENT
+Long experience in transformers design and manufacture has enabled us to produce high quality products. Fueled by high commitment for continuous improvement and innovation, PT. Bambang Djaja manufactures a lot of product variants such as: Oil Immersed Distribution Transformers, Cast Resin Distribution Transformers (dry type), Power Transformers up to 275 KV, Instrument Transformers (CT & PT), Overhead Solutions (Isolator, Lightning Arrester, Fuse Cut Out) and also Service Centre.
+
+CUSTOMER ORIENTED
+We understand that each customer has different requirement that need specific solution. So instead of giving one size fits all products, we take the time to sit with our clients together and giving our best solution to meet their specific needs.
+
+GROWING TOGETHER
+Customer is our main focus. We provide the best product and solution for our customers, so they can be the best in their field. B&D Transformer can be designed according to IEC 60076 Standard; ANSI C.57 / NEMA Standard, SPLN T3 (for Power Transformer in Indonesia) and also certified by PT PLN (Persero) Puslitbang (LMK Certificate).
+
+B&D POWER TRANSFORMER
+Basic requirement for a power transformer is to have a high efficiency and reliability, as this is a significant investment over a long period of time. Each transformer is uniquely designed according to customer requirement and type of application (ie: voltage, power rating, efficiency, network, generator etc), to specific standard (ie: IEC, ANSI /NEMA, SPLN T3), to specific locations (ie: ambient temperature, pollution level, altitute, etc).
+
+PT Bambang Djaja manufactures power tansformer following the specification require by customer according to the application and standard, up to 275 KV and capacity up to 200 MVA.
+
+Our Power Transformer product variants are:
+- Medium Power Transformer
+- Step up Power Transformer
+- Auto Transformer
+- Booster Transformer
+- Mobile Transformer
+- Reactors
+
+In order to provide a good quality and reliable Power Transformers products, we depend on safe design criteria, high quality materials, proven production methodology supported by latest automated equipments, skilled and experienced personnel, accurate and complete test facility and also manufacture with the right production process.
+
+MATERIAL
+
+Core MATERIAL
+Silicon steel, as material for core is the basic element for a transformer. B&D adopts stacking system with step lap joint method to organize silicon steel in core assembly. Step lap joint is the way to go to organize silicon steel to form a core with low losses & noise. Bottom side of a core will be clamped with yoke clamp, to strengthen the core construction.
+
+Windings MATERIAL
+Windings, as the part that is subjected to high electrical current flow, windings are expected to have high mechanical stength. This strength is achieved by choice in winding method, kind of material used, and winding equipment used. Disc and cylindrical type winding with isolated rectangular copper wires will have a high mechanical strength, and can sustain for a long period of operation time. Disc type winding is positioned in the high voltage side, and is divided by radial and axial cooling channels. Multi layer type winding is positioned in the low voltage side, and consist of concentrically superimposed cylindrical winding and separated by axial oil duct. After winding, the coils are pressed and dried under constant pressure, measured and geometrically adjusted if required.
+
+Insulation MATERIAL
+All insluation materials (press board, kraft paper, impregnated paper, thermally upgraded paper) has the best quality, and supplied by world class insulation manufacturer such as: Weidmann, Pucaro, Munksjo, Krempel. B&D as standard use class A insulation class, but can follow other class if required.
+
+Tanks MATERIAL
+Our tank is designed with a special software which could provide optimum size and support needed. The objective is to produce tank with optimum size dan weight for ease of transport and site installation. Tank is designed to withstand load and vaccum condition, and is manufactured from high quality steel material. Accessories available for tank includes: lifting lug, jacking pad, ladder, etc. Tank cover can be designed with fully welded or bolted type. In order to guarantee the quality, tank will be tested for: leakage and, pressure.
+
+Tap Changer MATERIAL
+There are two kind of type of Tap Changer for transformers: Off Load Tap Changer (OCTC) & On Load Tap Changer (OLTC). Meanwhile, based on arc quenching methodology, OLTC consists of: oil type & vacuum type. A transformer using OLTC, can be equipped with AVR (Automatic Voltage Regulator) unit for automatic operation, neverthelles the transformer still can be operated manually. B&D capable to produce a transformer using either Off Load / On Load Tap Changer using worldwide class product.
+
+Bushing & Accessories MATERIAL
+HV bushing is one of critical part of power transformer and we need to pay attention for the material. There are 2 types of HV bushing for power transformer: Oil Impragnated Paper (OIP) and Resin Impragnated Paper (RIP) Bushing, ceramic type or polymer type. B&D can provide customer need for all type of bushing with worldwide class product. Accessories, protection and metering need high accuracy to ensure the protection and metering. B&D Transformer utilize worldwide class product.
+
+B&D FACILITIES
+
+Design Software
+Using sophisticated design software, every transformer goes through design process and simulation to fullfill required criteria before the start production process. In this process, designer goes through:
+1. Short circuit calculation force analysis
+2. Field plot analysis
+3. Active part design
+4. Tank design & analysis, etc
+By using analysis and simulation software, we will get an illustration of transformer condition before it is even manufactured.
+
+Controlled Working Environment
+Cleanliness and low humidity are important factors to support good transformer manufacturing process. Our factory is HVAC controlled for temperature, humidity, and pressure. The goal is to achieve low relative humidity and floating dust particle inside manufacturing hall.
+
+Winding Machine FACILITY
+We use horizontal and vertical winding machine, each equipped with tension control system. A good tension is critical to achieve the required mechanical strength to withstand posible fault during lifetime of the transformer. This constant tensioning will be implemented from begining until the end of the winding process.
+
+Isostatic Pressing Machine FACILITY
+Isostatic pressing machine will be used for coil sizing before core coil assembly, to get a coil with correct dimension from the beginning. It is important not to continually adjust the coil in later stage, as it will adversely affect its insulation integrity.
+
+Coil Assembly Platform FACILITY
+After sizing process, coil will be assembled in coil assembly platform tools, to combine HV, LV and FR coil into one drum before core coil assembly process.
+
+Vapor Phase Deposition Drying & Desert Room
+Using VPD instead of conventional hot air vacuum drying technolgy will result in faster and drier end result. Furthermore, we use Micavac VPD drying technology, which further increase our drying efficieny and guarantee the least intrusion into our insulation materials lifetime. This will guarantee isolation paper with longer lifetime. After drying process, tightening on some part of the active parts and final checking will be done in the desert room, which is conditioned with low relative humidity to prolong exposure time available before oil immersion.
+
+Testing FACILITY
+We use complete set of acurate test equipments from Haefely AG. Our test bay is shielded from outside electromagnetic signal and noise. Our impulse test capable is up to 1600 KV.
+
+Warehouse FACILITY
+Open warehouse allow us to keep stock of transformer outside, to guarantee smooth production flow and supply to our customer.
+
+B&D SERVICES
+
+Shipment & Installation
+Shipment of power transformer is an important matters. Dimension, weight and road condition to the project location becoming our concern. Shipment will be done by dismantled condition (main tank, radiator, and oil). Main tank will be injected by Nitrogen (N2) to guarantee no moisture goes inside the tank. Shock/impact recorder can be provided (depend on neccessity) to monitor the shock could happen during the transport time. Transformer will be re-assembled at site and oil filling will be done through purification process.
+
+Site Acceptance Test SERVICE
+To ensure the transformer in a good condition and ready to operate, Site Acceptance test need to be done before comissioning. Site acceptance test will cover:
+1. Insulation Resistance test
+2. Transformer Turn Ratio test (TTR)
+3. Breakdown Voltage test (BDV)
+4. Etc (depends on customer requirement)
+Our field service engineers are quipped with comprehensive testing equipment which is periodically callibrated to ensure high accuration test result.
+
+After Sales SERVICE
+B&D offers a various range of after sales service from commisioning service, routine check & maintenance, and repair. The after sales service is handled by dedicated service division within the company, manned by trained personnel and equipped with comprehensive tools. Our service personnel and tools are available from our service centers both in Jakarta and Surabaya. Supported with a complete databe of every products that we ever supplied, B&D is committed to provide the best after sales service to its customers.
+
+PRODUCT STANDARD & CERTIFICATION
+B&D Transformers is designed to fulfill either IEC 60076; ANSI C.57/NEMA also SPLN T3. Up to know, B&D power transformer with SPLN T3 standard, had been certified by PT PLN (Persero) Puslitbang (LMK certificate).
+
+PROJECT REFERENCES
+
+| Specification | Location / Project Name | Province / Area |
+| :--- | :--- | :--- |
+| 70kV/20kV 30 MVA | Babat Substation, Bojonegoro | East Java |
+| 3 Units of 167MVA (500MVA) 275kV (Single Phase Power Transformers) | Binjai Substation, Medan | North Sumatra |
+| 150/70kV 100MVA | GIS Waru, ULTG Surabaya Selatan, Unit Pelaksana Transmisi Surabaya | Surabaya, East Java |
+| 150kV/22kV 60 MVA | Nganjuk Substation, Nganjuk | East Java |
+| 2 Units of 40/50 MVA GIS 150 kV/13,8 kV | PT. Pertamina (Persero) Refinery Unit IV, Cilacap | Central Java |
+| 157.5/13.8kV 145 MVA | PLTU Teluk Sirih, Padang | West Sumatra |
+| 70kV/11kV 30 MVA | PT. Meares Soputan Mining, Manado | North Sulawesi |
+| 70kV/22kV 30MVA | Cangkring Substation, Cirebon | West Java |
+| 11kV/150kV 60MVA | PLTMG Sorong | Papua |
+| 150kV/22kV 60MVA | Medari Substation, Sleman | DI Yogyakarta |
+| 150kV/22kV 60 MVA | Maumere Substation | East Nusa Tenggara |

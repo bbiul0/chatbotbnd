@@ -1,0 +1,84 @@
+TMU (TRANSFORMER MONITORING UNIT)
+TÜV Rheinland CERTIFIED
+Management System: ISO 9001:2015, ISO 14001:2015, ISO 45001:2018
+www.tuv.com ID 9105063643
+
+HOW THE TRANSFORMER MONITORING UNIT WORKS
+
+1. Stand alone for single private user.
+2. Local Network connected with private access for multiple Tx (Transformers).
+3. Internet connection for private & Multiple Tx and connected to B&D for maintenance contract.
+
+SYSTEM ARCHITECTURE COMPONENTS
+- Transformers
+- IoT Add-On
+- Database
+- Web UI (User Interface)
+- Telegram Notification
+- User
+
+FEATURES
+- Real time all parameter profile with transformer status condition.
+- Integration Tap position no for OLTC Tx (On Load Tap Changer Transformer).
+- Customized alarm/trip setting for Overload, Unbalance, Voltage drop/over, High Oil Temperature, High Winding, High Bus bar.
+- Asset Availability, Energy consumed.
+- Daily, Weekly, Monthly, Yearly Report and Analysis include SAIFI & SAIDI.
+- Failure Check recommendation.
+- Easy-Operated and Real-time Monitoring via WEB-UI.
+- Preventive Checks scheduling.
+- Notifications in the form of Telegram as per settings.
+
+GOLD VERSION FEATURES (ADD-ON)
+- Geo location with Alert Pop Ups & Communication status.
+- Advanced electrical Parameters such as Harmonics (THD%, I & V).
+- Advance K-Rated Measurement and De-rated recommendation.
+- UPS Backup Power.
+
+WEB UI MENU
+- Parameter Profile Dashboard
+- Setting & Report
+
+OTHER VERSION OF TMU®
+- Oil Moisture Sensor
+- Gas Sensor
+- Noise Sensor
+- Cast Resin TMU®
+- N2 Cushion TMU®
+- Conservator type TMU®
+
+SPECIFICATION
+
+Physical Parameter:
+- Oil Temp
+- Winding Temp @phase
+- Bushing Flag/Bus bar Temp @phase
+- Ambient Temp (Optional)
+- Oil Level with Auto Gas fault detect (Gas Collector Optional)
+- Pressure value measurement
+- All in one Integrated Safety Device
+
+Electrical Parameter:
+- Voltage @phase
+- Current @phase
+- Power Factor
+- Active Power KW
+- Reactive Power KVAR
+- KVA
+- Consumption KWh & KVARh
+- Transformer Efficiency
+- Harmonic up to 31 orde (Gold Version)
+- K-Rated & De-rated (Gold Version)
+- Modbus communication
+
+Physical Output
+- Relay output for Physical Alarm (Buzzer & Flash)
+- Relay output for Tripping MV & LV cubical
+
+Digital Output:
+- Web User Interface
+- Telegram Application Output
+
+Available I/O for extended sensor:
+- Analog Input
+- Digital Input (Ex. For Sudden Pressure, others)
+- Digital Output

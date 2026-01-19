@@ -1,0 +1,574 @@
+#aichat-widget {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+#aichat-widget *:not(.material-symbols-rounded) {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.material-symbols-rounded {
+    font-family: 'Material Symbols Rounded' !important;
+
+    /* ... lines 12-129 ... */
+    .aichat-message-content {
+        display: inline-block;
+        /* --- ADJUST BUBBLE PADDING HERE --- */
+        padding: 8px 12px;
+
+        /* --- ADJUST FONT THICKNESS HERE --- */
+        /* 400=Regular, 500=Medium, 600=SemiBold */
+        font-weight: 400;
+
+        border-radius: 18px;
+        max-width: 80%;
+        word-wrap: break-word;
+        /* Improved typography */
+        line-height: 1.5;
+    }
+
+    font-weight: normal;
+    font-style: normal;
+    display: inline-block;
+    line-height: 1;
+    text-transform: none;
+    letter-spacing: normal;
+    word-wrap: normal;
+    white-space: nowrap;
+    direction: ltr;
+}
+
+#aichat-toggle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #006FBA 0%, #2481e4 100%);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#aichat-toggle:hover {
+    transform: scale(1.1);
+}
+
+#aichat-container {
+    position: absolute;
+    /* --- ADJUST POSITION HERE --- */
+    bottom: 75px;
+    right: 5px;
+
+    /* --- ADJUST SIZE HERE --- */
+    /* Width: Min 300px, Max 400px, but responsive */
+    width: clamp(350px, 85vw, 350px);
+    /* Height: Min 500px, Max 700px, but responsive */
+    height: clamp(400px, 75vh, 600px);
+
+    /* Safety caps to keep it on screen */
+    max-height: calc(100vh - 120px);
+    max-width: calc(100vw - 40px);
+
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+#aichat-header {
+    background: linear-gradient(135deg, #006FBA 0%, #2481e4 100%);
+    color: white;
+    /* --- ADJUST HEADER PADDING HERE --- */
+    /* 12px = Top/Bottom, 17px = Left/Right */
+    padding: 17px 17px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#aichat-header h3 {
+    margin: 0;
+    color: white;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+
+#aichat-header h3 span {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+#aichat-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+}
+
+#aichat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+    background: #f7f9fc;
+}
+
+.aichat-message {
+    margin-bottom: 16px;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.aichat-message-user {
+    text-align: right;
+}
+
+.aichat-message-bot {
+    text-align: left;
+}
+
+.aichat-message-content {
+    display: inline-block;
+    /* --- ADJUST BUBBLE PADDING HERE --- */
+    padding: 8px 12px;
+    border-radius: 18px;
+    max-width: 80%;
+    word-wrap: break-word;
+    font-weight: 400;
+    /* Improved typography */
+    line-height: 1.5;
+}
+
+.aichat-message-user .aichat-message-content {
+    background: linear-gradient(135deg, #006FBA 0%, #2481e4 100%);
+    color: white;
+    text-align: left;
+    /* Keep user text left or regular */
+}
+
+.aichat-message-bot .aichat-message-content {
+    background: white;
+    color: #333;
+    border: 1px solid #e1e8ed;
+    width: 100%;
+    /* Allow full width up to max-width */
+    text-align: left;
+    /* Default alignment */
+}
+
+/* Markdown Styles */
+.aichat-message-content p {
+    margin: 0 0 8px 0;
+    text-align: left;
+}
+
+.aichat-message-content p:last-child {
+    margin-bottom: 0;
+}
+
+.aichat-message-content ul {
+    margin: 8px 0;
+    padding-left: 20px;
+    text-align: left;
+}
+
+.aichat-message-content li {
+    margin-bottom: 4px;
+    list-style-type: disc;
+}
+
+.aichat-message-content strong {
+    font-weight: 700;
+}
+
+#aichat-actions {
+    padding: 8px 15px;
+    background: white;
+    border-top: 1px solid #e1e8ed;
+}
+
+.aichat-btn-secondary {
+    width: 100%;
+    padding: 8px;
+    background: white;
+    border: 2px solid #006FBA;
+    color: #006FBA;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.aichat-btn-secondary:hover {
+    background: #006FBA;
+    color: white;
+}
+
+#aichat-input-area {
+    display: flex;
+    padding: 12px 15px;
+    background: white;
+    border-top: 1px solid #e1e8ed;
+}
+
+#aichat-input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #e1e8ed;
+    border-radius: 24px;
+    outline: none;
+    font-size: 12px !important;
+    min-width: 0;
+}
+
+#aichat-input:focus {
+    border-color: #006FBA;
+}
+
+#aichat-send {
+    margin-left: 10px;
+    padding: 10px 16px;
+    background: linear-gradient(135deg, #006FBA 0%, #2481e4 100%);
+    color: white;
+    border: none;
+    border-radius: 24px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: transform 0.2s ease;
+    white-space: nowrap;
+}
+
+#aichat-send:hover {
+    transform: scale(1.05);
+}
+
+#aichat-send:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.aichat-typing {
+    display: inline-block;
+    padding: 12px 16px;
+    background: white;
+    border: 1px solid #e1e8ed;
+    border-radius: 18px;
+}
+
+.aichat-typing span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #006FBA;
+    margin: 0 2px;
+    animation: bounce 1.4s infinite ease-in-out;
+}
+
+.aichat-typing span:nth-child(1) {
+    animation-delay: -0.32s;
+}
+
+.aichat-typing span:nth-child(2) {
+    animation-delay: -0.16s;
+}
+
+@keyframes bounce {
+
+    0%,
+    80%,
+    100% {
+        transform: scale(0);
+    }
+
+    40% {
+        transform: scale(1);
+    }
+}
+
+/* Ensure font inheritance for form elements */
+input,
+button,
+textarea,
+select {
+    font-family: inherit;
+}
+
+/* Responsive Font Sizes */
+#aichat-header h3 {
+    font-size: clamp(16px, 4vw, 18px);
+}
+
+#aichat-input,
+.aichat-message-content,
+.aichat-btn-secondary {
+    font-size: clamp(12px, 3.5vw, 14px);
+}
+
+/* Feedback Buttons */
+.aichat-feedback {
+    display: flex;
+    gap: 8px;
+    margin-top: 4px;
+    padding-left: 4px;
+    opacity: 0.8;
+}
+
+.aichat-feedback-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #94a3b8;
+    /* Slate 400 */
+    padding: 4px;
+    border-radius: 4px;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.aichat-feedback-btn:hover {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+.aichat-feedback-btn.active {
+    color: #006FBA;
+}
+
+.aichat-feedback-btn .material-symbols-rounded {
+    font-size: 14px;
+}
+
+.aichat-suggestions {
+    margin-top: 10px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    z-index: 5;
+    position: relative;
+}
+
+.aichat-suggestion-btn {
+    background: white;
+    border: 1px solid #006FBA;
+    color: #006FBA;
+    padding: 8px 14px;
+    /* Larger touch target */
+    border-radius: 16px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: inherit;
+    white-space: normal;
+    /* Allow wrapping */
+    text-align: left;
+    max-width: 100%;
+    line-height: 1.3;
+}
+
+.aichat-suggestion-btn:hover {
+    background: #006FBA;
+    color: white;
+}
+
+/* Mobile: Revert to Bottom-Right/Bottom-Sheet style instead of Center */
+@media (max-width: 480px) {
+    #aichat-toggle {
+        width: 48px;
+        height: 48px;
+        bottom: 15px;
+        right: 15px;
+    }
+
+    #aichat-container {
+        position: fixed;
+        /* --- MOBILE ADJUSTMENTS --- */
+        top: auto;
+        left: auto;
+        transform: none;
+
+        /* Vertical Distance from Bottom */
+        bottom: 80px !important;
+
+        /* Horizontal Distance from Right */
+        right: 10px !important;
+
+        /* Width calc affects left margin too (100vw - 40px means 20px left + 20px right) */
+        width: calc(100vw - 20px);
+        max-width: 380px;
+        height: 65vh;
+        /* Taller on mobile */
+        max-height: 600px;
+
+        border-radius: 12px;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    }
+
+    #aichat-actions {
+        padding: 8px 15px;
+        /* Compact actions area */
+        font-size: 12px;
+    }
+
+    .aichat-btn-secondary {
+        padding: 8px;
+        /* Compact button */
+        font-size: 12px;
+    }
+
+    #aichat-header {
+        /* --- ADJUST MOBILE HEADER PADDING HERE --- */
+        padding: 12px 16px;
+        /* Reduced padding */
+    }
+
+    #aichat-header h3 {
+        font-size: 14px;
+        /* Smaller font */
+    }
+
+    #aichat-input-area {
+        padding: 8px;
+        /* Reduced padding */
+    }
+
+    #aichat-send {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    #aichat-input {
+        padding: 8px;
+        font-size: 12px !important;
+    }
+}
+
+/* --- ENHANCED MARKDOWN SUPPORT (MERGED) --- */
+
+/* Headers */
+.aichat-message-content h1,
+.aichat-message-content h2,
+.aichat-message-content h3,
+.aichat-message-content h4,
+.aichat-message-content h5,
+.aichat-message-content h6 {
+    font-weight: 700;
+    margin: 16px 0 8px 0;
+    color: #111827;
+    line-height: 1.3;
+}
+
+.aichat-message-content h1 {
+    font-size: 1.4em;
+}
+
+.aichat-message-content h2 {
+    font-size: 1.25em;
+}
+
+.aichat-message-content h3 {
+    font-size: 1.1em;
+}
+
+/* Lists */
+.aichat-message-content ul,
+.aichat-message-content ol {
+    margin: 8px 0 12px 0;
+    padding-left: 24px;
+}
+
+.aichat-message-content li {
+    margin-bottom: 4px;
+    padding-left: 4px;
+}
+
+.aichat-message-content ul {
+    list-style-type: disc;
+}
+
+.aichat-message-content ol {
+    list-style-type: decimal;
+}
+
+/* Typography */
+.aichat-message-content strong {
+    font-weight: 700;
+    color: #000;
+}
+
+.aichat-message-content em {
+    font-style: italic;
+}
+
+.aichat-message-content blockquote {
+    border-left: 4px solid #006FBA;
+    margin: 12px 0;
+    padding-left: 12px;
+    color: #4b5563;
+    font-style: italic;
+    background: #f9fafb;
+}
+
+/* Links */
+.aichat-message-content a {
+    color: #006FBA;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.aichat-message-content a:hover {
+    text-decoration: underline;
+}
+
+/* Code */
+.aichat-message-content code {
+    background: #f3f4f6;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 0.9em;
+    color: #d14;
+}
+
+.aichat-message-content pre {
+    background: #1f2937;
+    color: #f3f4f6;
+    padding: 12px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 12px 0;
+}
+
+.aichat-message-content pre code {
+    background: transparent;
+    color: inherit;
+    padding: 0;
+    font-size: 0.85em;
+}

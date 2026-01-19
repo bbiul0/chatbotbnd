@@ -1,0 +1,198 @@
+FILENAME: B_D_Company Profile.txt
+
+B&D TRANSFORMER
+Simply Reliable
+Dari Anak Negeri Untuk Indonesia
+
+================================================================================
+SECTION: COMPANY OVERVIEW
+================================================================================
+ABOUT US
+PT BAMBANG DJAJA is a National Transformer Manufacturer company in Indonesia, established since 1985 in Surabaya, started by design and manufacture of oil immersed distribution transformers using B&D trademark, serving domestic and international market.
+
+CONTINUOUS IMPROVEMENT
+Long experience in transformers design and manufacture has enabled us to produce high quality products. Fueled by high commitment for continuous improvement and innovation, PT. Bambang Djaja manufactures a lot of product variants such as: Oil Immersed Distribution Transformers, Cast Resin Distribution Transformers (dry type), Power Transformers up to 275 KV, Instrument Transformers (CT & PT), Overhead Solutions (Isolator, Lightning Arrester, Fuse Cut Out) and also Service Centre.
+
+CUSTOMER ORIENTED
+We understand that each customer has different requirement that needs specific solution. So instead of giving one size fits all products, we take the time to sit with our clients together and giving our best solution to meet their specific needs.
+
+GROWING TOGETHER
+Customer is our main focus. We provide the best product and solution for our customer, so they can be the best in their field. B&D Transformer is designed to fulfill either SPLN 50-1997; SPLN D3: 2007; SPLN D3: 2008; IEC 60076; ANSI C.57 / NEMA, also SPLN T3 (for Power Transformer in Indonesia). The products are certified by PT PLN (Persero) Puslitbang (LMK Certificate); PT PLN (Persero) Pusertif (Sertifikat Pengawasan Mutu SPM); and for certain transformer types, certifications are done by ASTA (Association of Short-Circuit Testing Authorities Australia), and KERI (Korea Electrotechnology Research Institute - Korea).
+
+================================================================================
+SECTION: VISION & MISSION
+================================================================================
+VISION
+TO BECOME THE PREFERRED ENERGY SOLUTION PROVIDER IN THE REGION THROUGH OUR PRODUCTS AND SERVICES.
+
+MISSION
+- TO CONDUCT BUSINESS IN AN ETHICAL WAY.
+- TO GIVE THE BEST VALUE PROPOSITION TO OUR CUSTOMERS.
+- TO CONTINUOUSLY IMPROVE OUR BUSINESS PROCESSES AND EXCEL IN WHAT WE DO.
+- TO PROVIDE SUSTAINABLE RETURN AND LONG TERM GAIN TO OUR STAKEHOLDERS.
+- TO NURTURE AND REWARD OUR EMPLOYEES BASED ON VALUE THEY BRING TO THE COMPANY.
+- TO GIVE BACK TO THE SOCIETY WHERE WE DO BUSINESS IN.
+- TO DO BUSINESS IN A RESPONSIBLE MANNER TO OUR ENVIRONMENT.
+
+================================================================================
+SECTION: OUR COMMITMENT
+================================================================================
+HUMAN RESOURCES
+In our line of industry, a thorough understanding of energy delivery system, solid grasp of theoretical concept, experience in the field, and unending attention to detail could mean the difference between success and disaster. At B&D, we are backed by a team of talented, experienced and dedicated personnel in the field. Our accumulated knowledge is a treasure trove, which we constantly refresh and complement with continuous flow of new ideas. We conduct various trainings among our staff in order to share and to keep abreast of new development in our field. All this is to guarantee our customers get the best product possible.
+
+QUALITY CONTROL
+Quality is our number one priority. We implement standard working procedure throughout our business process. We conduct various checks and inspections throughout production process to ensure they meet the highest criteria. For raw material and components which we buy, we establish a long term relationship and conduct routine inspections to ensure their quality meet our criteria.
+
+RESEARCH & DEVELOPMENT
+We are constantly looking for ways to improve. We dedicate our personnel and expend resources to make better performing product and to make them more efficiently. We keep in touch with the latest development in new material that able to enhance our product, We regularly upgrade our production facility to use the latest most efficient tools in production technology. We benchmark ourselves against the best in the field, and make it our goal to surpass them.
+
+================================================================================
+SECTION: OUR FACILITIES
+================================================================================
+B&D follows a strict rule of business process as dictated in its Standard Operating Procedure (SOP), which has been formalized in its ISO document. This is to ensure quality consistency and timely finish of its product.
+
+DESIGN
+Backed by sophisticated and accurate design software, this process ensures that product is according to its stated specification and will perform in the most demanding environment.
+
+MANUFACTURING:
+- WINDING: Windings are made from material with 98% or higher purity of copper or aluminum. These windings are designed to withstand short circuit and overload working condition according to stated standard.
+- CORE CUTTING: Cores are made from high quality grain oriented silicon steel. Cutting process use state of the art cutting technology to ensure minimum burr is produced. Wound core is further annealed to remove losses that might occur during production step. Stack core uses step-lap joint method to produce a better magnetic flux path, which will further reduce no-load loss, excitation current, sound level and to prevent core deformation during field usage.
+- AUTO WELDING (TANK): Clamp and tank design ensures structure that prevents deformation and leakage during its operating lifetime. Steel plate is cut using CNC cutting technology to ensure dimensional precision. Assembled tank goes through leak test and pressure test to ensure there are no leakages. Typical tank finishing process includes sand blasting, promar topcoat painting with 70 micron minimum thickness. Additional hot deep galvanize and other rust-proofing method are available for special application.
+- VACUUM DRYING & OIL FILLING: Drying is done under fine vacuum to remove as many water content from the active part. Oil filling is also done under fine vacuum to ensure optimal impregnation process. The end result is a transformer with optimal level of dryness and minimal humidity content for long time performance.
+
+INSPECTION & TESTING
+Inspection are performed at several preset check points along the process, beginning from raw material acceptance and throughout the production routes. All transformers undergo final testing, in which performace are tested according to applicable standard and requirement.
+
+================================================================================
+SECTION: OUR PRODUCTS
+================================================================================
+POWER TRANSFORMER
+Transformer specially-designed for application in voltages above 40 kV and has large power rating. Available up to 275 kV and power rating up to 500 MVA (3 x 167 MVA).
+
+OIL DISTRIBUTION TRANSFORMER
+Transformer that is specifically-designed to be totally sealed (no contact at all with outside air). Can be totally oil filled or with N2 gas as a cushion. Can be equipped with conservator as oil container to align pressure inside the tank. Available starting from voltage below 3.3 kV up to 40 kV with power rating up to 100 MVA.
+
+CAST RESIN TRANSFORMER
+Also known as dry-type transformer. Insulated with epoxy resin which enable the transformer less-maintenance and better fire-safety. Enclosure is available to be added for indoor or outdoor application. If change in voltage is required OLTC (on load tap changer), tapping up to 17 positions is available upon request.
+
+INSTRUMENT TRANSFORMER
+Small size transformers invented to be used mainly for metering, sensor triggering protection device and supplying power to operate small devices.
+
+OVERHEAD SOLUTION
+Insulator and protection devices used in the medium voltage overhead transmission line.
+
+================================================================================
+SECTION: OUR SERVICES
+================================================================================
+AFTER SALES
+B&D offers a various range of after sales service from commisioning service, routine check & maintenance, and repair. The after sales service is handled by dedicated service division within the company, manned by trained personnel and equipped with comprehensive tools. Our service personnel and tools are available from our service centers both in Jakarta and Surabaya. Supported with a complete database of every product that we ever supplied, B&D is committed to provide the best after sales service to its customes.
+
+DISTRIBUTION
+B&D serves customers from differing application both across Indonesia and abroad. We stock common products and make to order the rests according to customer requuirement. We ship our products with professional packing standards, on time, from our distribution center located in Surabaya.
+
+================================================================================
+SECTION: CERTIFICATION
+================================================================================
+COMPANY CERTIFICATION
+In order to guarantee internal process within the company, PT Bambang Djaja has implemented standard ISO 9001: 2015 about Quality Management System; ISO 14001: 2015 about Environment Management System and ISO 45001 2018 about Health and Safety Management System for the scope of Design, Manufacture and Services Transformers and Electrical Components. Besides that, PT Bambang Djaja is certified for SMK3 (Sistem Management Keselamatan dan Kesehatan Kerja) issued by Ministry of Manpower & Transmigration of Republic Indonesia. All those certifications are well achieved PT Bambang Djaja to guarantee that production process will run smoothly.
+
+PRODUCT STANDARD & CERTIFICATION
+B&D Transformer is designed to fulfill either SPLN D3: 2020; SPLN D3: 2008; IEC 60076; ANSI C.57 / NEMA also SPLN T3 (for Power Transformer in Indonesia). The products are certified by PT. PLN (Persero) Puslitbang (LMK Certificate); PT. PLN (Persero) Pusertif (Sertifikat Pengawasan Mutu-SPM). For certain transformer types, certification are done by ASTA (Association of Short Circuit Testing Authorities Australia), KERI (Korea Electrotechnology Research Institute Korea), and ATEX (Certification for equipment that is used in Explosive ATmospheres / hazardous area).
+
+================================================================================
+SECTION: SOCIAL ACTIVITIES & AWARDS
+================================================================================
+SOCIAL ACTIVITIES
+As implementation of company mission to give back to the society where we do business in, PT Bambang Djaja has actively involved in social activites such as blood donation in cooperation with Indonesian Red Cross involving all layers of company personnel, active in the academic society by giving opportunity to vacational / university students for factory visit and job training, and becoming guess lecturer in a few universities / electrical community.
+
+AWARDS
+Other awards include Penghargaan Kecelakaan Nihil (Zero Accident Award), Award for On-the-Job Training issued by Ministry of Manpower and Transmigration, and other awards from our customers for participating in their social activities.
+
+================================================================================
+SECTION: CUSTOMER & PROJECT REFERENCES
+================================================================================
+PT. PLN PERSERO: PT PLN (Persero) Kantor Pusat, PT PLN (Persero) Wilayah, PT PLN (Persero) P3B, PT PLN (Persero) Pembangkitan Sumbagsel, PT PLN (Persero) Pembangkitan Jawa Bali, PT PLN (Persero) Unit Induk Pembangunan.
+
+O&G MARKET: Chevron Pacific Indonesia, Schlumberger Indonesia, Pertamina Cilacap, Pertamina Balikpapan, Pertamina Prabumulih, Pertamina Sanga Sanga, Pertamina Cepu, Lahendong 5 & 6, Siak Pusako, Medco, Kondur Petroleum, Petrochina, CNOOC, LNG Bontang, LNG Badak.
+
+INDUSTRIAL MARKET: Pelita Cengkareng, Eco Paper, Pupuk Sriwijaya, Semen Baturaja, Semen Bima, Semen Tonasa, Semen Rembang, Semen Padang, Indocement, Petrokimia, Bungasari Flour, HM Sampoerna, Gajah Tunggal, Paper Musim Mas, Asian Agri, Mayora Group, Maspion Group, Bando, Lotte Packaging, Century Bateries Indonesia, Royal Industry Indonesia, Sinar Mas Agri/SMART, Gresik Wilmar, MillsCargill Group, Sritek, Indofood.
+
+BUILDING & RESIDENTIAL MARKET: Puri Orchard, Ciputra World 2, Casa De Parco, One Park Avenue, South Quarter, Royal Tulip, Gallery West, SOHO Pancoran, Season City, Grand Rubina, Noble House, The Wave, Central Park, AIA Tower, Holiday Inn, Regent Bali, Mahkamah Agung RI, Jumeirah Hotel, SCBD Lot 10, Sherwood Apartment, Scientia Apartment, Sopodel Office Tower, MNC Tower Surabaya, Lenmarc Surabaya, Medan Center Point, Bale Kota Tangerang.
+
+EXPORT: Brunei Darussallam, Malaysia, Sri Lanka, Timor Leste, Thailand, Philippines, Sudan, Yemen.
+
+MINING: Meares Soputan Mining, Bukit Asam, ICA Tayan, Arutmin, Aneka Tambang, Indoferro.
+
+INFRASTRUCTURE MARKET POWER PLANT / IPP: GMF Aeroasia hanggar 4, Hang Nadim Batam, Bandara Ende, Bandara Merauke, Bandara Adi Sumarmo, Bandara Gusti Ngurah Rai, Bandara Lombok, Bandara TNI AL Juanda, TPK Koja, PDAM Tirtanadi, PLTD Ambon, PLTD Bali, PLTD Pare-pare, PLTD Kendari, PLTU Bukit Asam, PLTU Berau, PLTU Tanjung Batu, Kutai Timur Energy, Kaltimex Energy.
+
+EPC: PLTMH Parmonangan, PT Wijaya Karya, PLTMH Ampana, PLTMH Lambur, Bima Golden Power Indo, PLTD Perbatasan NKRI, PT Hutama Karya, PT Adhi Karya, PT Waskita Karya, PT Rekayasa industri, PT Pembangunan Perumahan, PT Tripatra.
+
+================================================================================
+SECTION: CONTACT
+================================================================================
+HEAD OFFICE & FACTORY 1: Surabaya - East Java. Jl. Rungkut Industri III/56 Surabaya 60293 - Indonesia. Phone: +62-31-8438703 (Hunting). Fax: +62-31-8438350.
+
+FACTORY 2: Mojokerto - East Java. Ngoro Industrial Park (NIP) Blok C1-2, Ngoro Mojokerto 61385 - Indonesia.
+
+BRANCH OFFICE (MEDAN): Medan - North Sumatera. Kompleks Centrium Business Centre No. 78 Jl. Brigjen. Katamso, Kel. Aur Medan 20151 - Indonesia. Phone/Fax: +62-61-4574518.
+
+BRANCH OFFICE (SEMARANG): Semarang - Central Java. Ruko Mataram Square Blok 3A Jl. Karangwulan Utara No.2 Semarang 50136 - Indonesia. Phone/Fax: +62-24-86041083.
+
+BRANCH OFFICE (JAKARTA): Jakarta - DKI Jakarta. The Suites Tower, 6th Floor, Suites 0601-0602 Jl. Boulevard Pantai Indah Kapuk No. 1 Kav.OFS Jakarta Utara 14470-Indonesia. Phone: +62-21-29032778 (Hunting). Fax: +62-21-29032781.
+
+EMAIL & WEB: sales@bambangdjaja.com, service@bambangdjaja.com, www.bambangdjaja.com.
+
+
+CONTACT INFORMATION
+
+PT. BAMBANG DJAJA
+Cut the complexity make it Simply Reliable
+Power, Distribution & Instrument Transformers
+
+HEAD OFFICE & FACTORY I
+Surabaya - East Java
+Jl. Rungkut Industri III/56
+Surabaya, 60293 - Indonesia
+Phone: +6231 843 8703 (Hunting)
+Fax: +6231 843 8350
+
+FACTORY II
+Mojokerto - East Java
+Ngoro Industrial Park (NIP)
+Blok C1-2, Ngoro, Mojokerto, 61385 - Indonesia
+Phone: +62321 681 5322
+Fax: +62321 681 5323
+
+BRANCH OFFICE
+Jakarta - DKI Jakarta
+The Suites Tower, 6th Floor, Suites 0601-0602
+Jl. Boulevard Pantai Indah Kapuk No. 1 Kav. OFS
+Jakarta Utara, 14470 - Indonesia
+Phone: +6221 2903 2778 (Hunting)
+Fax: +6221 2903 2781
+
+REPRESENTATIVE OFFICE: Medan - North Sumatra
+Kompleks Centrium Business Centre No. 78
+Jl. Brigjen Katamso (Kel. Aur)
+Medan 20151 - Indonesia
+Phone/Fax: +6261 457 4518
+
+REPRESENTATIVE OFFICE: Semarang - Central Java
+Ruko Mataram Square, Blok 3A
+Jl. Karangwulan Utara No. 2
+Semarang, 50136 - Indonesia
+Phone/Fax: +6224 8604 1083
+
+REPRESENTATIVE OFFICE: Bandung - West Java
+Jl. Taman Kopo Indah 3 Blok E/16 No. 9
+Margaasih, Bandung 40218 - Indonesia
+Phone/Fax: +6222 5442 7549
+
+DIGITAL CONTACT
+For Sales Inquiry: sales@bambangdjaja.com
+For Services Inquiry: service@bambangdjaja.com
+www.bambangdjaja.com
+
+PT. Bambang Djaja
+Copyright 2020
+Edition: 01 & 02

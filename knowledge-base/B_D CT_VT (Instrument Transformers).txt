@@ -1,0 +1,105 @@
+# PRODUK B&D: INSTRUMENT TRANSFORMER
+Current Transformer and Voltage Transformer
+
+CERTIFICATIONS
+TÜV Rheinland CERTIFIED
+Management System: ISO 9001:2015, ISO 14001:2015, ISO 45001:2018
+www.tuv.com ID 9105063643
+
+INSTRUMENT TRANSFORMER DESCRIPTION
+Instrument transformers are high accuracy class electrical devices used to isolate or transform voltage or current levels. The most common usage of instrument transformers is to operate instruments or metering from high voltage or high current circuits, safely isolating secondary control circuitry from the high voltages or currents. The primary winding of the transformer is connected to the high voltage or high current circuit, and the meter or relay is connected to the secondary circuit.
+
+APPLICATIONS
+- Indoor/Outdoor
+- Switchgear assemblies
+- Motor controllers
+- Over power transformer bushings
+- Over circuit breaker bushings
+- Metering
+- Relaying
+- Current sensing
+
+ADVANTAGES
+- Insulation Class B
+- Premium Epoxy Resin makes long lasting CT and VT product
+- The only instrument transformer manufacturer in Indonesia that use Automatic Pressure Gelation (APG) process for high quality products and precision shape.
+- Best resistance to mechanical, electrical, thermal shock stresses.
+- More durable products.
+
+STANDARDS
+B&D instrument transformers comply with applicable national and international standards:
+SPLN, NEMA, LMK, ANSI, ASA, IEC
+
+---
+
+CURRENT TRANSFORMER (CT)
+Current Transformer is an instrument transformer specially designed to provide current in secondary coil proportional to the current flowing in primary coil.
+
+CT FOR INDOOR APPLICATION
+Models: CBI 2401, CBI 2402, CBI 2403, CBI 2404, CBI 2405
+
+| Parameter | Specification |
+| :--- | :--- |
+| **Highest System Voltage** | 24/50/125 kV |
+| **Rated Primary Current** | 10 to 4000 A |
+| **Rated Short-time Thermal Current** | Up to 60kA/1s (Depending on Rated Primary Current, Accuracy Class & Burden) |
+| **Accuracy Class** | Measurement: 0.2s; 0.2; 0.5s; 0.5; 1 <br> Protection: 5P10, 5P15, 5P20, 10P10, or PX |
+| **Rated Burden** | Up to 30 VA (Outputs higher than 40VA are available upon request) |
+
+CT FOR OUTDOOR APPLICATION
+Models: CBO
+
+| Parameter | Specification |
+| :--- | :--- |
+| **Highest System Voltage** | 24/50/125 kV |
+| **Rated Primary Current** | 10 to 2500 A |
+| **Rated Short Thermal Current (Ith)** | Up to 25kA/1s (Depending on Rated Primary Current, Accuracy Class and Burden) |
+| **Accuracy Class** | Measurement: 0.2s; 0.2; 0.5s; 0.5; 1 <br> Protection: 5P10, 5P15, 5P20, 10P10, or PX |
+| **Rated Burden** | Up to 30 VA (Outputs higher than 40VA are available upon request) |
+
+CURRENT TRANSFORMER RING (CT RING)
+Current Transformer Ring has an opening in the center to accommodate a primary conductor (busbar or cable) through it. In a ring type/ bar primary type CT the working ampere-turns are determined by the primary current and therefore the accuracy that can be offered with these CT becomes progressively inferior as the rated primary current decreases.
+
+CT RING FOR INDOOR/OUTDOOR APPLICATION
+Models: CBR0000, CBR0071, CBR0077, CBR0078
+
+| Parameter | Specification |
+| :--- | :--- |
+| **Highest System Voltage** | 0.72/3/- kV |
+| **Rated Primary Current** | 50 to 4000 A |
+| **Short Time Current** | Up to 40 kA/1s |
+| **Accuracy Class** | Measurement: 0.2s; 0.2; 0.5s; 0.5; 1 <br> Protection: 5P10, 5P15, 5P20, 10P10, or PX |
+| **Rated Burden** | Up to 30 VA (Output higher than 40 VA available upon request) |
+
+---
+
+VOLTAGE TRANSFORMER (VT)
+Voltage Transformer (VT), also called Potential Transformers (PT) is an instrument transformer specially designed to present load to the supply being measured and have an accurate voltage ratio for metering & protection.
+
+VT FOR INDOOR APPLICATION
+Models: PBI 2401, PBI 2402, PBI 2404, PBI 2405
+
+| Parameter | Specification |
+| :--- | :--- |
+| **Highest System Voltage** | 24/50/125 kV |
+| **Rated Primary Current (Voltage)** | Up to 20/√3 kV |
+| **Rated Voltage Factor** | 1.2 Cont; 1.9/30s; 1.9/8h |
+| **Accuracy Class** | Measurement: 0.2; 0.5; 1 <br> Protection: 3P; 6P |
+| **Rated Burden** | 10; 15; 20; 25; 30; 50; 75; 100 VA |
+
+VT FOR OUTDOOR APPLICATION
+Models: Single Pole, Double Pole
+
+| Parameter | Specification |
+| :--- | :--- |
+| **Highest System Voltage** | 24/50/125 kV |
+| **Rated Primary Current (Voltage)** | Up to 20/√3 kV |
+| **Rated Voltage Factor** | 1.2 Cont; 1.9/30s; 1.9/8h |
+| **Accuracy Class** | Measurement: 0.2; 0.5; 1 <br> Protection: 3P; 6P |
+| **Rated Burden** | 10; 15; 20; 25; 30; 50; 75; 100; 500 VA |
+
+---
+
+CUSTOMERS LIST
+- Government: PT. PLN (Persero)
+- Switchgear Manufacturers: Schneider Electric, ORMAZABAL, SIEMENS, BSO

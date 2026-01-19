@@ -1,0 +1,114 @@
+# PRODUK B&D: MOBILE TRANSFORMER
+
+UNIT GARDU BERGERAK
+PLN
+
+CERTIFICATIONS
+LMK
+TÜV Rheinland CERTIFIED
+Management System: ISO 9001:2015, ISO 14001:2015, ISO 45001-2018
+www.tuv.com ID 9105063643
+
+PRODUCT DESCRIPTION
+MOBILE Transformer
+Mobile transformer is a transformer with additional equipment (trolley, switchgear, cable, etc) installed as a united system and used for mobile purposes.
+
+APPLICATIONS of MOBILE Transformer
+Mobile transformer used to temporarily replace transformer that is out of service either for maintenance, equipment failure, natural disasters, short circuit, and also used for big event.
+
+ADVANTAGES of Mobile Transformer
+- Quick Installation
+- Easy operation
+- Safe for operator and environment
+- Flexible mobility
+
+TYPE of MOBILE Transformer
+1. Padmounted Mobile Transformer
+- Integrated trafo & MV chamber
+- Turning angle 45°
+- Standard HV panel and LV panel for Padmounted
+
+| High Voltage (HV) | Low Voltage (LV) |
+| :--- | :--- |
+| Plug in Bushing | Indicator lamp |
+| Overload and failure fuse | Main MCCB |
+| Load Break Switch | Digital power meter |
+| | Line with MCCB/fuse protection |
+
+2. Conventional Mobile Transformer
+Standard HV panel and LV panel for Powerpact, Movepact and Truck
+
+High Voltage (HV) Panel:
+- Plug in bushing (incoming and out going)
+- Overload and failure fuse
+- Load Brek Switch
+- MV Cable with termination
+
+Low Voltage (LV) Panel:
+- Motorized main MCB with motorized
+- Digital kWh meter
+- Phase Indicator lamp
+- Lighting lamp
+- Syncronize indicator lamp
+- Line with MCB/Fuse Protection
+
+3. POWER BANK Type
+- LV cable roller provided
+- Turning angle 28°
+- MV Panel use oil immerse type
+
+4. TRUCK Type
+- LV cable roller provided
+- Turning angle 45°
+- Transformer and MV panel is separated
+- MV Panel can use oil immerse type or cubicle type
+
+SPECIFICATIONS (DIMENSIONS)
+
+| Capacity | Padmounted | Dimension (mm) (l x w x h) | Powerbank | Dimension (mm) (l x w x h) | Truck | Dimension (mm) (l x w x h) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+|160 kVA| √| 3500x1800x2700 |√ | 3700x1700x2475|√|3500x1800x2700|
+|200 kVA| √| 3500x1800x2700 |√ | 3700x1700x2475|√|3500x1800x2700|
+|250 kVA| √| 3600x1800x2700 |√ | 3700x1700x2475|√|4600x1850x2800|
+|315 kVA| √| 3600x1850x2800 |√ | 3700x1700x2475|√|4600x1850x2800|
+|400 kVA| √| 3600x1850x2900 |√ | 3700x1700x2475|√|4600x1850x2900|
+|630 kVA| √| 4600x1850x3000 | - | 4000x1900x2700|√|4600x1850x3000|
+
+Note: Tolerance ±10%
+
+MOBILE TRANSFORMER REFERENCES LIST 2019
+
+| CUSTOMER NAME | QUANTITY | RATING | PROJECT AREA |
+| :--- | :--- | :--- | :--- |
+| PT. PLN (Persero) Wilayah Sulawesi Utara, Sulawesi Tengah dan Gorontalo | 6 | 200kVA/20kV/400V/50Hz | SULAWESI |
+| PT. PLN (Persero) Unit Induk Distribusi Lampung | 1 | 400kVA/20 kV/400V/50Hz | LAMPUNG |
+| PT. PLN (Persero) Unit Induk Distribusi Lampung | 1 | 250kVA/20kV/400V/50Hz | LAMPUNG |
+| PT. PLN (Persero) Unit Induk Distribusi Lampung | 1 | 250kVA/20kV/400V/50Hz | LAMPUNG |
+| PT. Pertamina (Persero) | 1 | 400kVA/20 kV/400V/50Hz | PONTIANAK |
+| PT. PLN (Persero) Unit Induk Distribusi Lampung | 1 | 400kVA/20 kV/400V/50Hz | LAMPUNG |
+| PT. PLN (Persero) Unit Induk Distribusi Lampung | 7 | 160kVA/20kV/400V/50Hz | LAMPUNG |
+| PT. PLN (Persero) Unit Induk Distribusi Lampung | 1 | 200kVA/20kV/400V/50Hz | LAMPUNG |
+| PT. PLN (Persero) Unit Induk Wilayah Riau | 2 | 400kVA/20 kV/400V/50Hz | PEKANBARU DAN RENGAT |
+| PT. PLN (Persero) Unit Induk Distribusi Jawa Timur | 21 | 250kVA/20kV/400V/50Hz | SURABAYA |
+| PT. PLN (Persero) Unit Induk Wilayah Papua | 9 | 250kVA/20kV/400V/50Hz | JAYAPURA |
+| PT. PLN (Persero) Unit Induk Wilayah Papua | 2 | 250kVA/20kV/400V/50Hz | JAYAPURA |
+| PT. PLN (Persero) Unit Induk Wilayah Papua | 4 | 250kVA/20kV/400V/50Hz | JAYAPURA |
+| PT. PLN (Persero) Unit Induk Wilayah Papua | 4 | 250kVA/20kV/400V/50Hz | JAYAPURA |
+| PT. PLN (Persero) Unit Induk Wilayah Papua | 2 | 250kVA/20kV/400V/50Hz | JAYAPURA |
+| PT. PLN (Persero) Unit Induk Wilayah Papua | 2 | 400kVA/20 kV/400V/50Hz | PAPUA |
+| PT. PLN (Persero) Unit Induk Wilayah Papua | 2 | 400kVA/20 kV/400V/50Hz | PAPUA |
+| PT. PLN (Persero) Unit Induk Wilayah Papua | 4 | 400kVA/20 kV/400V/50Hz | PAPUA |
+| PT. PLN (Persero) Unit Induk Wilayah Maluku dan Maluku Utara | 9 | 250kVA/20kV/400V/50Hz | AMBON |
+| PT. PLN (Persero) Unit Induk Wilayah Nusa Tenggara | 1 | 250kVA/20kV/400V/50Hz | MATARAM |
+
+Conventional Mobile Transformer Components
+- Transformer
+- LV Switchgear
+- Roller Cable
+- MV Switchgear
+
+Padmounted Components
+-Cable Storage
+- Transformer
+-HV Side
+-LV Side

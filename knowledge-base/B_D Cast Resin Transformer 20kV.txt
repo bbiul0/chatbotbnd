@@ -1,0 +1,80 @@
+# PRODUK B&D: CAST RESIN TRANSFORMER
+
+CERTIFICATIONS & STANDARDS
+INTERTEK
+ASTA RECOGNIZED LABORATORY
+LMK
+TÜV Rheinland CERTIFIED
+Management System: ISO 9001:2015, ISO 14001:2015, ISO 45001:2018
+www.tuv.com ID 9105063643
+
+PRODUCT DESCRIPTION
+Dry Type Transformer with epoxy casted coil technology. Designed and manufactured in Indonesia. Superior performance and low maintenance.
+
+SPECIFICATION
+Standard: IEC 60076-11
+Rated Voltage: Up to 36 kV
+Insulation Temp. Class: F (155 deg C)
+Partial Discharge Level: <10 pC
+
+CONSTRUCTION
+Cooling System: AN/AF
+Application: Indoor or outdoor with enclosure
+Terminal Position: HV terminal at side, LV Lead Bar on top
+Mounting: Ground mounted or with roller
+
+ACCESSORIES
+- Digital winding thermo with contact
+- Cross flow cooling fans
+- Enclosure IP 20/ IP 23/IP 32
+
+APPLICATION
+Hospital, Shopping Mall, School, Apartment, High Rise Building, Industry, Office Tower, etc.
+
+CERTIFICATES
+- INTERTEK
+- ASTA RECOGNIZED LABORATORY
+- ASTA Certificate
+- Intertek Certificate No. 21985
+- ASTA Certificate of Type Tests
+
+DETAILED TECHNOLOGY
+B&D Cast Resin transformer are manufactured and tested acording to the highest standards and quality level.
+
+High voltage windings are cast void free under high vacum and cured in computer controlled condition to produce windings with no cracks and totally without any internal air cavities. Our winding technology also ensures an optimum voltage distribution across the coils.
+
+Low voltage windings ensure that current density is distributed evenly along the conductor thus eliminating the axial forces which are normaly higher in low voltage currents.
+
+Magnetic core is made of high quality cold rolled grain oriented silicon steel, cut to the highest accuracy with state-of-the-art machinery. It is fully protected with corrosive protection and is stacked using step lap stacking method to further reduce noise lavel of the transformer.
+
+20 kV SYSTEM VOLTAGE SPECIFICATIONS
+
+Copper Winding Specifications
+Capacity Up to 5000 kVA
+
+| Phase | Capacity (kVA) | Impedance (%) | No Load Loss (Watt) | Load Loss (Watt) | Total Loss (Watt) | Transformer Dimension IP 00 (L x W x H mm) | Transformer Weight (kg) | Enclosure Dimension IP 20/23/32 (L x W x H mm) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 3 | 630 | 4 | 1600 | 8800 | 10400 | 1700 x 1300 x 1692 | 2650 | 2375 x 1712 x 2422|
+| 3 | 800 | 5 | 1900 | 9500 | 11400 | 1700 x 1500 x 1695 | 2900 | 2375 x 1712 x 2422 |
+| 3 | 1000 | 5 | 2350 | 11000 | 13350 | 1800 x 1500 x 1782 | 3100 | 2375 x 1712 x 2422|
+| 3 | 1250 | 5.5 | 2500 | 15800 | 18300 | 2000 x 1650 x 2125 | 3600 | 2650 x 1960 x 2570 |
+| 3 | 1600 | 6 | 2900 | 18200 | 21100 | 2060 x 1650 x 2115 | 4070 | 2650 x 1960 x 2570 |
+| 3 | 2000 | 7 | 3400 | 23000 | 26400 | 2290 x 1750 x 2085 | 5410 | 2910 x 1960 x 2570 |
+| 3 | 2500 | 7 | 4200 | 24700 | 28900 | 2400 x 1750 x 2014 | 5580 | 2910 x 1960 x 2570 |
+
+Aluminium Winding Specifications
+Capacity Up to 5000 kVA
+
+| Phase | Capacity (kVA) | Impedance (%) | No Load Loss (Watt) | Load Loss (Watt) | Total Loss (Watt) | Transformer Dimension IP 00 (L x W x H mm) | Transformer Weight (kg) | Enclosure Dimension IP 20/23/32 (L x W x H mm) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 3 | 630 | 4 | 1600 | 8800 | 10400 | 1600 x 1300 x 1911 | 2050 | 2400 x 1765 x 2670 |
+| 3 | 800 | 5 | 1900 | 9500 | 11400 | 1680 x 1500 x 2042 | 2400 | 2400 x 1765 x 2670 |
+| 3 | 1000 | 5 | 2350 | 11000 | 13350 | 1690 x 1500 x 2195 | 2650 | 2400 x 1765 x 2670 |
+| 3 | 1250 | 5.5 | 2500 | 15800 | 18300 | 1735 x 1500 x 2195 | 3070 | 2560 x 1710 x 2832 |
+| 3 | 1600 | 6 | 2900 | 18200 | 21100 | 1900 x 1500 x 2277 | 3850 | 2560 x 1710 x 2832 |
+| 3 | 2000 | 7 | 3400 | 23000 | 26400 | 2100 x 1900 x 2364 | 4300 | 2810 x 2115 x 2832 |
+| 3 | 2500 | 7 | 4200 | 24700 | 28900 | 2300 x 1902 x 2420 | 4720 | 2810 x 2115 x 2832 |
+
+*The specification above can be customized according to customer requirement and standard.
+**Tolerance for dimension ± 10%
+

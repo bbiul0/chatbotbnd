@@ -1,0 +1,70 @@
+FILENAME: B&D Padmounted 2020.pdf
+# PRODUK B&D: Padmounted Transfomer
+
+================================================================================
+SECTION: PRODUCT OVERVIEW
+================================================================================
+PRODUCT NAME: PADMOUNTED TRANSFORMER
+BRAND: B&D TRANSFORMER (Simply Reliable)
+CERTIFICATIONS:
+- LMK
+- TUV Rheinland Certified
+- ISO 9001:2015 (Quality Management System)
+- ISO 14001:2015 (Environment Management System)
+- ISO 45001:2018 (Occupational Health and Safety)
+
+================================================================================
+SECTION: KEY ADVANTAGES
+================================================================================
+ADVANTAGE OF B&D PADMOUNTED TRANSFORMER:
+- EASY INSTALLATION
+- LVMDP (Low Voltage Main Distribution Panel) PROVIDED
+- COMPACT DIMENSION
+- NO BUILDING REQUIRED
+- CUBICLE/FUSE CUT OUT PROVIDED
+- ALL ACCESSORIES PLACED INSIDE CABINET
+
+================================================================================
+SECTION: TECHNICAL SPECIFICATIONS
+================================================================================
+CAPACITY: 100 kVA Up to 2500 kVA
+RATED VOLTAGE: 20 kV Up to 36 kV
+INSTALLATION: Outdoor
+STANDARD: SPLN D3 / IEC / ANSI
+
+PROTECTION & METERING:
+- Safety on MV Side: Bay O Net Fuse and ELSP Fuse
+- Safety on LV Side: MCCB and Fuse
+- Metering on TR Side: Volt and Ampere Meter
+
+================================================================================
+SECTION: COMPONENT DETAILS (FRONT & BACK VIEW)
+================================================================================
+MAIN COMPONENTS:
+- Transformer Cover
+- Oil Level Indicator
+- Load Brake Switch
+- Lifting Eye
+- Tank Assembly
+- N2 Filling Valve
+- Bay O Net Fuse
+- High Voltage Plug In Bushing
+- Radiator / Corrugated Fin
+- Tee Connector
+- Eye Lug
+- Tap Changer
+- Oil Drain Valve
+- Oil Thermometer
+- Pressure Vacuum Bleeder
+- Pressure Relieve Device
+- Oil Filling Valve
+- Power Meter
+- Main MCCB
+- Compartment
+- Copper Connector
+- Low Voltage Porcelain Bushing
+- NH Fuse
+- Receptacle 220 V
+- NH Fuse Rail
+- Forklift Hole
+- Ground Base

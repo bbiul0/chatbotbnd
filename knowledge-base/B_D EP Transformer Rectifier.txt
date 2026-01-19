@@ -1,0 +1,28 @@
+# PRODUK B&D: EP TRANSFORMER RECTIFIER
+
+CERTIFICATIONS
+TÜV Rheinland CERTIFIED
+Management System: ISO 9001:2015, ISO 14001:2015, ISO 45001:2018
+www.tuv.com ID 9105063643
+
+PRODUCT DESCRIPTION
+Transformer Rectifier Control Panel
+It is a control board for rectifying transformer. It realizes DSP (digital signal process) which is for optimal response and process against events and given roles. It is easy to control with simple operation and supports multiple languages for understanding the functions.
+
+EP Transformer Rectifier
+EP Transformer Rectifier is transformer that generate high voltage DC (in kV), which use for eliminating/reduce dust/smoke or other fine particles through induction of electrostatic charge method. This kind transformer used in many application that have dust/smoke residue like cement industry, electrical generator that use coal as its main fuel, etc.
+
+FEATURES
+1. Transformer Rectifier Complete with Protection Function
+2. Protection Function: Over voltage/over current/over temperature /interlock
+3. Full digital control (DSP) and monitoring Io, Vo, and arc counting
+4. Complete with accessories and safety switch: Oil temperature, oil level, pressure relief device
+5. High arc suppression control
+6. Low input power consumption
+7. Higher average voltage (increasing sparking voltage)
+8. Higher power factor around 0.93
+9. Collection efficiency higher for certain loads
+10. Easy installation
+11. Input voltage range: 3 phases, 400VAC (±10%), freq: 50/60 Hz
+12. Output voltage range: 35 to 100 kVDC
+13. Output current range: 20 to 4000 mADC

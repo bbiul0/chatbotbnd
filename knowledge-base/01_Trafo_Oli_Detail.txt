@@ -1,0 +1,37 @@
+# PRODUK B&D: OIL IMMERSED DISTRIBUTION TRANSFORMER (TRAFO OLI)
+
+**Spesifikasi Umum**
+- **Tipe:** Oil Immersed (Pendingin Minyak)
+- **Tegangan:** 20 kV / 400 V (Bisa disesuaikan permintaan)
+- **Material Kumparan:** Tembaga (Copper)
+- **Standar Desain:** IEC 60076
+- **Toleransi:** +/- 5% (Sesuai standar)
+
+**Tabel Spesifikasi Teknis (Standard Design 20kV)**
+*Catatan: Dimensi dan berat adalah perkiraan (approximate) dan dapat berubah.*
+
+| Kapasitas (kVA) | Rugi Besi / No Load (Watt) | Rugi Tembaga / Load (Watt) | Impedansi (%) | Arus Eksitasi (%) | Volume Oli (Liter) | Berat Total (kg) | Dimensi P x L x T (mm) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **25** | 90 | 380 | 4 | 2.4 | 130 | 500 | 900 x 400 x 1400 |
+| **50** | 150 | 900 | 4 | 2.3 | 155 | 522 | 1010 x 630 x 1195 |
+| **100** | 340 | 1950 | 4 | 2.3 | 190 | 770 | 1030 x 630 x 1290 |
+| **160** | 490 | 2400 | 4 | 2.3 | 250 | 950 | 1000 x 700 x 1500 |
+| **200** | 530 | 2900 | 4 | 2.2 | 268 | 892 | 1240 x 700 x 1240 |
+| **250** | 600 | 3800 | 4 | 2.1 | 300 | 990 | 1297 x 726 x 1290 |
+| **315** | 700 | 4600 | 4 | 2.0 | 330 | 1280 | 1420 x 830 x 1335 |
+| **400** | 930 | 5650 | 4 | 1.9 | 330 | 1295 | 1400 x 910 x 1415 |
+| **630** | 1300 | 7600 | 4 | 1.8 | 430 | 1775 | 1495 x 950 x 1435 |
+| **800** | 1500 | 8100 | 4.5 | 2.5 | 440 | 2115 | 1500 x 960 x 1585 |
+| **1000** | 1600 | 12500 | 5 | 2.4 | 530 | 2420 | 1690 x 1110 x 1565 |
+| **1250** | 2000 | 15000 | 5.5 | 2.7 | 685 | 2990 | 1840 x 1280 x 1595 |
+| **1600** | 2200 | 19000 | 6 | 2.0 | 855 | 3375 | 1965 x 1335 x 1685 |
+| **2000** | 2700 | 25000 | 7 | 2.0 | 1220 | 4640 | 2215 x 1485 x 1795 |
+| **2500** | 2800 | 28000 | 7 | 2.0 | 1350 | 5325 | 2235 x 1495 x 1880 |
+| **3000** | 3400 | 31450 | 7.5 | 2.0 | 1700 | 6660 | 2405 x 1545 x 1990 |
+| **3150** | 3700 | 32450 | 7.5 | 2.0 | 1960 | 6720 | 2555 x 1998 x 1565 |
+| **3500** | 3700 | 32450 | 7.5 | 2.0 | 1730 | 6825 | 2435 x 1585 x 2000 |
+| **4000** | 4450 | 44000 | 7.5 | 2.0 | 2425 | 8535 | 2575 x 2170 x 1605 |
+
+**Informasi Tambahan**
+- Kapasitas lain (rating) tersedia berdasarkan permintaan.
+- Gambar teknis final (Final Drawing) akan diterbitkan setelah PO.

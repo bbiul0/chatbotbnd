@@ -1,0 +1,82 @@
+PRODUCT PANORAMA (Produk-produk B&D)
+
+CERTIFICATIONS
+SMK3
+TÜV Rheinland CERTIFIED
+Management System: ISO 9001:2015, ISO 14001:2015, ISO 45001:2018
+www.tuv.com ID 9106083643
+
+ABOUT US
+PT. Bambang Djaja, better known as B&D Transformer, is the leading manufacturer of power, distribution and instrument transformers in Indonesia. Established in 1985 in Surabaya, Indonesia, the company has continued to excel and equip itself with the latest technology, machineries and highly-qualified professionals in order to serve the growing demands of transformer both in Indonesia and globally. In year 2016, PT Bambang Djaja has successfully become the first "purely own Indonesian" company to manufacture 150 kV power transformers. The company plans to continue growing further, and is now in full development for ratings up to 500 kV.
+
+B&D Transformer is designed to fulfill either SPLN 50-1997; SPLN D3: 2007; SPLN D3: 2008; IEC 60076; ANSI C.57 / NEMA also SPLN T3 (for Power Transformer in Indonesia). The products are certified by PT. PLN (Persero) Puslitbang (LMK Certificate); PT. PLN (Persero) Pusertif (Sertifikat Pengawasan Mutu-SPM). For certain transformer types, certification are done by ASTA (Association of Short-Circuit Testing Authorities Australia), and KERI (Korea Electrotechnology Research Institute-Korea).
+
+CONTINUOUS IMPROVEMENT
+CUSTOMER ORIENTED
+GROWING TOGETHER
+
+OUR PRODUCTS:
+
+**POWER & DISTRIBUTION TRANSFORMER**
+
+1. HERMETICALLY SEALED AND CONSERVATOR DISTRIBUTION TRANSFORMER
+Transformer that is specifically-designed to be totally sealed (no contact at all with outside air). Can be totally oil filled or with N2 gas as a cushion. Can be equipped with conservator as oil container to align pressure inside the tank. Available starting from voltage below 3.3 kV up to 40 kV with power rating up to 100 MVA.
+
+2. AVR TRANSFORMER
+Transformer specially-designed to be installed in electrical network with unstable input voltage to be converted into stable output voltage. Equipped with OLTC (On Load Tap Changer) as a device for on load tapping movement and an AVR unit that will enable this transformer to operate automatically.
+
+3. POWER TRANSFORMER
+Transformer specially-designed for application in voltages above 40 kV and has large power rating. Available up to 275 kV and power rating up to 500 MVA (3 x 167 MVA).
+
+4. MULTITAPPING TRANSFORMER
+Designed up to 52 off-load tap changer position. Used to stabilize motor voltage in specific applications, for example in deep-channel pump operations.
+
+5. PADMOUNTED TRANSFORMER
+It is transformer equipped with self protection system (a fuse) and equipped with switching LBS type for medium voltage side and MCCB / Fuse for low voltage side. Available for up to 36 kV and power rating up to 2500 KVA.
+
+6. SINGLE PHASE CSP TRANSFORMER
+Single phase transformer equipped with self protection and designed according SPLN D3: 2007 standard.
+
+7. CAST RESIN TRANSFORMER
+Also known as dry-type transformer. Insulated with epoxy resin which enables the transformers to be low-maintenance, unlike oil-immersed transformers. Have much better fire safety compared to oil-immersed transformers. Enclosure is available to be added for outdoor installation.
+
+8. ARC FURNACE TRANSFORMER
+Specially-designed for power supply implementation in the steel manufacturing plants with arc furnace method.
+
+9. VARIABLE SPEED DRIVE TRANSFORMER
+Specially-designed to convert low voltage VFD/VSD signals to be used for controlling medium-voltage electrical motor speed.
+
+10. PHASE SHIFTING TRANSFORMER
+Specially-designed to suppress the harmonics value caused by certain equipment in an electrical system.
+
+11. COMPACT SUBSTATION
+Is a solution package for distribution substation consisting of MV/LV transformers, MV switchgears and LV switchgears installed inside compartment to be a ready-to-use system. Available power rating from 160 kVA up to 3500 kVA.
+
+12. MOBILE TRANSFORMER
+Mobile transformer is a transformer with additional equipment (trolley, switchgear, cable, etc) installed as a united system and used for mobile purposes. Available for 20 kV system, with power rating up to 1000 kVA.
+
+**OVERHEAD SOLUTION**
+
+1. FUSE CUTOUT
+A device which combines a fuse and a switch, used in primary overhead feeder lines and taps to protect transformers from short circuit and overloads.
+
+2. POLYMER INSULATOR
+Is a pole-mounted product made from polymer and used as isolation against electrical short between conductors or conductor to ground (Available in 2 types: suspension type and tension type for voltage rating up to 24 kV).
+
+3. LIGHTNING ARRESTER
+Is a product made from polymer and equipped with varistor, which has a function to pass surge voltage to ground. lightning arrester has a function to protect equipment from surge disruption. Available for voltage from 18 kV up to 27 kV with breaking surge voltage capacity up to 10 kA.
+
+**INSTRUMENT TRANSFORMER**
+
+1. INDOOR CT & PT
+Specially-designed transformer for metering and protection application in medium voltage system for indoor installation. Available for voltage system up to 36 kV, phase to neutral or phase to phase (for VT), and block or ring type (for CT).
+
+2. OUTDOOR CT & PT
+Specially-designed transformer for metering and protection application in medium voltage system for outdoor installation. Available for voltage system up to 36 kV, phase to neutral or phase to phase (for VT).
+
+3. RING CT
+Specially-designed transformers for metering and protection application in medium voltage system. For indoor application, ring CT is usually installed on cables inside a fully-insulated switchgear. For outdoor application, ring CT is usually mounted on bushing transformer. Available for voltage rating up to 36 kV.
+
+AFTER SALES SERVICE
+B&D offers a various range of after sales service from commisioning service, routine check & maintenance, and repair. The after sales service is handled by dedicated service division within the company, manned by trained personnel and equipped with comprehensive tools. Our service personnel and tools are available from our service centers both in Jakarta and Surabaya. Supported with a complete database of all products that we ever supplied, B&D is committed to provide the best after sales service to its customers.
+

@@ -1,0 +1,45 @@
+# PRODUK B&D: LOAD AUTO STABILIZER (LAS)
+
+LAS 100
+20 KV
+Dari Anak Negeri Untuk Indonesia
+
+CERTIFICATIONS
+SMK3
+TÜV Rheinland CERTIFIED
+Management System: ISO 9001:2015, ISO 14001:2015, ISO 45001:2018
+www.tuv.com ID 9105063543
+
+PRODUCT DESCRIPTION
+Load Auto Stabilizer (LAS)
+LAS adalah solusi terbaik untuk perbaikan drop tegangan. bekerja di tegangan distribusi, mempunyai respon yang cepat, bekerja secara otomatis.
+LAS is the best solution for drop voltage fix. working in distrubution voltage, has a fast response, work automatically.
+
+ADVANTAGE OF LAS
+- Instalasi mudah (Simple installation)
+- Pemasangan dalam atau luar (Outdoor or Indoor Installation)
+- AC masukan dan keluaran (AC input and output)
+- Pemasangan di lantai atau tiang (Pad or pole mounting)
+- Menstabilkan tegangan keluaran secara otomatis (Automatically stabilizes the output voltage)
+- Variasi tegangan regulasi besar (Wide voltage regulation range)
+- Indikator oli, temperatur oli, pengaman tekanan lebih (Oil Level indicator, oil temperature, pressure relief device)
+- Otomatis bypass bila terjadi kegagalan fungsi (Automatic bypass circuitry assures failsafe operation)
+
+TECHNICAL SPECIFICATIONS
+
+| CATEGORY | FEATURE | +10%; -30% |
+| :--- | :--- | :--- |
+| **Electrical** | Capacity in KVA | 100 KVA |
+| **Input** | Nominal Operating Voltage | 22,000 - 11,000 Volts (AC) |
+| | Sag Voltage | 40% |
+| | Nominal Frequency | 47-63 Hz |
+| **Output** | Nominal Voltage | 400 Volts AC, 3 Phase |
+| | Power Efficiency (Worst Incoming Voltage) | Over 95% |
+| | Voltage Regulation | ±1% |
+| **Physical** | Annunciation | LED Display for Regulation Mode, Bypass Mode, Fault Condition |
+
+COMPONENTS VISUALIZATION
+- Trafo VS LAS
+- Panel VS LAS
+- KWH Meter PLN
+- Panel LV PLN

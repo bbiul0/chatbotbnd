@@ -1,0 +1,109 @@
+# PRODUK B&D: Jenis-Jenis Charger B&D
+
+================================================================================
+SECTION: PRODUCT OVERVIEW
+================================================================================
+PRODUCT LINE: ELECTRIC VEHICLE CHARGING STATION
+BRAND: B&D TRANSFORMER (Simply Reliable)
+KEY SELLING POINTS:
+- EASY TO INSTALL AND OPERATE
+- HIGH EFFICIENCY, RELIABLE AND STABLE PERFORMANCE
+- SUPPORTS MULTIPLE CHARGING
+- CUSTOMABLE PAYMENT METHODS
+- ETHERNET OR WIRELESS (3G/4G, GPRS & WIFI (OPTIONAL))
+- RFID CARD / OCPP (OPTIONAL)
+- OVER THE AIR DATA UPDATE
+- IP 55 (Other IP class available upon request)
+- Comply charge.in / PLN Mobile Apps
+- GB/T Connector (available upon request to replace one of the DC Connector)
+
+SAFETY FEATURES:
+EQUIPPED WITH SAFETY FEATURES:
+- OVERCURRENT
+- VOLTAGE DROP
+- RESIDUAL FLOW
+- PULSE VOLTAGE
+- LEAKAGE CURRENT
+- SHORT CIRCUIT CURRENT
+- OVER TEMPERATURE
+
+================================================================================
+SECTION: PRODUCT LINEUP & SPECIFICATIONS
+================================================================================
+
+1. AC CHARGER 7 kW
+- AVAILABLE UP TO 7 kW ALTERNATING CURRENT (AC)
+- 4.3 inch color touch screen
+- Wall and floor mounting
+- 1 AC output connector: Type 2
+
+2. AC CHARGER 22 kW
+- AVAILABLE UP TO 22 kW ALTERNATING CURRENT (AC)
+- 4.3 inch color touch screen
+- Floor mounting
+- 1 AC output connector: Type 2
+
+3. DC CHARGER 30 kW
+- AVAILABLE UP TO 30 KW DIRECT CURRENT (DC)
+- Fast charging
+- 7 inch display screen
+- Wall and Floor mounting
+- 2 DC output connectors: CCS2, CHAdeMO, *GB/T
+
+4. HYBRID CHARGER 50 kW
+- AVAILABLE UP TO 50 kW DIRECT CURRENT (DC) AND ALTERNATING CURRENT (AC)
+- Fast charging
+- 7 inch color touch screen
+- Floor mounting
+- 1 AC and 2 DC output connectors: Type 2, CCS2, CHAdeMO, *GB/T
+
+5. DC CHARGER 100 kW
+- AVAILABLE UP TO 100 kW DIRECT CURRENT (DC)
+- Fast charging
+- 7 inch display screen
+- Floor mounting
+- 2 DC output connectors: CCS2, CHAdeMO, *GB/T
+
+6. HYBRID CHARGER 150 kW
+- AVAILABLE UP TO 150 kW DIRECT CURRENT (DC) AND ALTERNATING CURRENT (AC)
+- Fast charging
+- 7 inch color touch screen
+- Up to 42 inch front LCD for advertising media (Optional)
+- Floor mounting
+- 1 AC and 2 DC output connectors: Type 2, CCS2, CHAdeMO, *GB/T
+
+7. DC CHARGER 180 kW
+- AVAILABLE UP TO 180 kW DIRECT CURRENT (DC)
+- Fast charging
+- 7 inch color touch screen
+- Floor mounting
+- 2 DC output connectors: CCS2, CHAdeMO, *GB/T
+
+8. MOVEABLE DC FAST CHARGING 30 kW
+- AVAILABLE UP TO 30 KW
+- Fast charging
+- 7 inch display screen
+- Moveable
+- 1 DC output connector: CCS2, CHAdeMO, GB/T
+
+9. DC CHARGER 360 kW
+- AVAILABLE UP TO 360 kW DIRECT CURRENT (DC)
+- Fast charging
+- 7 inch display screen
+- Up to 500A per output
+- Floor mounting
+- 2 DC output connector: CCS2, CHAdeMO, *GB/T
+
+*NOTE: GB/T Connector available upon request to replace one of the DC Connector. Other ratings available upon request.
+
+================================================================================
+SECTION: PROJECT REFERENCES
+================================================================================
+- SPKLU PLN
+- SPKLD PLN
+- PJB SURABAYA
+- PLN UIW PALEMBANG
+- PLN UP3 SURAKARTA
+- PLN LAMPUNG
+- PLN UID JAKARTA RAYA
+- REST AREA 626 A & B (MADIUN) TOLL NGAWI - KERTOSONO

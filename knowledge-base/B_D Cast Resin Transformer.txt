@@ -1,0 +1,83 @@
+# PRODUK B&D: CAST RESIN TRANSFORMER
+
+CERTIFICATIONS & STANDARDS
+INTERTEK
+ASTA RECOGNIZED LABORATORY
+LMK
+TÜV Rheinland CERTIFIED
+Management System: ISO 9001:2015, ISO 14001:2015, ISO 45001:2018
+www.tuv.com ID 9105063643
+
+PRODUCT DESCRIPTION
+Dry Type Transformer with epoxy casted coil technology. Designed and manufactured in Indonesia. Superior performance and low maintenance.
+
+SPECIFICATION
+Standard: IEC 60076-11
+Rated Voltage: Up to 36 kV
+Insulation Temp. Class: F (155 deg C)
+Partial Discharge Level: <10 pC
+
+CONSTRUCTION
+Cooling System: AN/AF
+Application: Indoor or outdoor with enclosure
+Terminal Position: HV terminal at side, LV Lead Bar on top
+Mounting: Ground mounted or with roller
+
+ACCESSORIES
+- Digital winding thermo with contact
+- Cross flow cooling fans
+- Enclosure IP 20/ IP 23/IP 32
+
+APPLICATION
+Hospital, Shopping Mall, School, Apartment, High Rise Building, Industry, Office Tower, etc.
+
+CERTIFICATES
+- INTERTEK
+- ASTA RECOGNIZED LABORATORY
+- ASA
+- ASTA Certificate
+- Intertek Certificate No. 21985
+- ASTA Certificate of Type Tests
+
+DETAILED TECHNOLOGY
+B&D Cast Resin transformer are manufactured and tested acording to the highest standards and quality level.
+
+High voltage windings are cast void free under high vacum and cured in computer controlled condition to produce windings with no cracks and totally without any internal air cavities. Our winding technology also ensures an optimum voltage distribution across the coils.
+
+Low voltage windings ensure that current density is distributed evenly along the conductor thus eliminating the axial forces which are normaly higher in low voltage currents.
+
+Magnetic core is made of high quality cold rolled grain oriented silicon steel, cut to the highest accuracy with state-of-the-art machinery. It is fully protected with corrosive protection and is stacked using step lap stacking method to further reduce noise lavel of the transformer.
+
+ADVANTAGE OF B&D CAST RESIN TRANSFORMER
+• Minimal Fire Risk
+• Minimal Maintenance
+• No Coolant (155 degC Temp)
+• High Short Time Overload Capability
+• Simple Increased Performance (140%)
+• Longer Lifetime due to insulation class H
+
+11 kV SYSTEM VOLTAGE SPECIFICATIONS
+
+High Losses Specifications
+
+| Phase | Capacity (KVA) | Impedance (%) | No Load Loss (Watt) | Load Loss (Watt) | Total Loss (Watt) | Transformer IP 00 (L x W x H mm) | Transformer Weight (kg) | Enclosure IP 20/23/32 (L x W x H mm) | Enclosure Weight (kg) | Total Weight (kg) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 3 | 800 | 6 | 1750 | 8700 | 10450 | 1600 x 820 x 1585 | 2455 | 1220 x 1940 x 1835 | 500 | 2955 |
+| 3 | 1000 | 6 | 2000 | 10100 | 12100 | 1700 x 820 x 1640 | 2775 | 2040 x 1220 x 1890 | 500 | 3275 |
+| 3 | 1250 | 6 | 2400 | 11700 | 14100 | 1720 x 820 x 1705 | 3265 | 2060 x 1220 x 1955 | 600 | 3865 |
+| 3 | 1600 | 6 | 2800 | 14400 | 17200 | 1720 x 820 x 1845 | 3780 | 2060 x 1220 x 2095 | 600 | 4380 |
+| 3 | 2000 | 6 | 3500 | 18400 | 21900 | 1830 x 820 x 2040 | 4370 | 2170 x 1220 x 2290 | 700 | 5070 |
+| 3 | 2500 | 6 | 4300 | 21200 | 25500 | 2120 x 900 x 2000 | 5350 | 2460 x 1300 x 2250 | 700 | 6050 |
+
+Low Losses Specifications
+
+| Phase | Capacity (KVA) | Impedance (%) | No Load Loss (Watt) | Load Loss (Watt) | Total Loss (Watt) | Transformer IP 00 (L x W x H mm) | Transformer Weight (kg) | Enclosure IP 20/23/32 (L x W x H mm) | Enclosure Weight (kg) | Total Weight (kg) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 3 | 800 | 6 | 1450 | 5000 | 6450 | 1650 x 820 x 1810 | 3175 | 1220 x 1990 x 2060 | 500 | 3675 |
+| 3 | 1000 | 6 | 1600 | 6100 | 7700 | 1700 x 820 x 1925 | 3780 | 2040 x 1220 x 2175 | 500 | 4280 |
+| 3 | 1250 | 6 | 1900 | 7500 | 9400 | 1700 x 820 x 1965 | 4150 | 2060 x 1220 x 2215 | 600 | 4750 |
+| 3 | 1600 | 6 | 2300 | 8800 | 11100 | 1760 x 820 x 2060 | 4895 | 2100 x 1220 x 2310 | 600 | 5495 |
+| 3 | 2000 | 6 | 2850 | 12000 | 14850 | 1800 x 820 x 2045 | 4850 | 2140 x 1220 x 2295 | 700 | 5550 |
+| 3 | 2500 | 6 | 3350 | 13900 | 17250 | 2140 x 900 x 2065 | 6450 | 2480 x 1300 x 2315 | 700 | 7150 |
+
+*The specification above can be costomized according to customer requirement and standard.

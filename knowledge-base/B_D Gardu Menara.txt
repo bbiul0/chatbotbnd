@@ -1,0 +1,79 @@
+# PRODUK B&D: UNIT GARDU MENARA
+
+CERTIFICATIONS
+B80
+LMK
+TÜV Rheinland CERTIFIED
+Management System: ISO 9001:2015, ISO 14001:2015, ISO 45001:2018
+www.tuv.com ID 9105063643
+
+DESKRIPSI PRODUK
+UNIT GARDU MENARA
+Gardu Menara adalah gardu distribusi yang terintegrasi dalam selungkup logam dan dipasang pada pondasi beton di atas permukaan tanah, membentuk gardu distribusi terpadu secara vertikal. PHBTR dipasang pada bagian tiang/bawah, sedangkan transformator distribusi pada bagian atas.
+
+APLIKASI UNIT GARDU MENARA
+Unit Gardu Menara digunakan untuk memberikan kesan simple dalam instalasi, rapi dan aman dalam pendistribusian listrik di area perkotaan maupun tempat pariwisata.
+- Perumahan
+- Taman
+- Industri
+
+KEUNGGULAN UNIT GARDU MENARA B&D TRANSFORMER
+- Instalasi yang mudah
+- Jaringan distribusi yang rapi dan aman
+- Menciptakan keindahan tata kota dan pariwisata
+- Aplikasi transfomator dari 50kVA - 250kVA.
+
+KOMPONEN UTAMA
+- Kompartemen Transformator
+- Kompartemen PHBTR
+- Panel PHBTR
+- Pondasi (TIDAK disediakan oleh pabrikan)
+- Transformator
+
+SPESIFIKASI TEKNIS UNIT GARDU MENARA 250kVA
+(SPLN D3.029-2:2018)
+
+| NO | URAIAN / SPESIFIKASI | JUMLAH | SATUAN |
+| :--- | :--- | :--- | :--- |
+| **1** | **TRANSFORMATOR SPLN D3: 2007** | | |
+| | Kapasitas Transformator: Maksimal 250 KVA | | |
+| | Standart: SPLN D3.002-1:2007 | | |
+| | Jumlah Fasa: 3 | | |
+| | Tipe Transformator: Outdoor | | |
+| **2** | **PHBTR** | | |
+| | MCB: MCB 3 phase IEC 60947-2: 2013 | 1 | Unit |
+| | Fuse Switch: Fuse Switch >400A/Size 2 IEC 60947-3:2008 | 2 | Unit |
+| | NH Fuse Link: SPLN D3.016-1:2010 | 6 | Pcs |
+| | Ampere Meter: IEC | 3 | Pcs |
+| | Volt Meter: IEC | 3 | Pcs |
+| | CT: SPLN D3.014-1 | 3 | Pcs |
+| | Meter Energi: Optional | | |
+| **3** | **PENTANAHAN** | | |
+| | Kabel Pentanahan Untuk Titik Netral dan Body Trafo: NYAF 16 mm² (Cu) | 45 | Meter |
+| | Terminal pembumian: 15 x 5 mm (Cu) | 1 | Unit |
+| **4** | **KOMPARTEMEN TRANSFORMATOR** | | |
+| | Dimensi Total: Panjang 1600 mm, Lebar 1600 mm, Tinggi 2100 mm | | |
+| | Jenis Plat Enclosure: Steel Cold Galvanized Annealed (SCGA) | | |
+| | Tebal Plat Enclosure: 2.3 mm | | |
+| | IP Enclosure: 34 | | |
+| | Kapasitas Transformator: 50kVA-250 kVA | | |
+| **5** | **KOMPARTEMEN PHBTR** | | |
+| | Kapasitas Beban Frame: 2 ton | | |
+| | Dimensi Total: Panjang 840 mm, Lebar 840 mm, Tinggi 2300 mm | | |
+| | Main Frame: INP 80 x 42 x 3.9 x 6.8 x 2.7 mm 12 m | | |
+| | Jenis Plat Enclosure: Steel Cold Galvanized Annealed (SCGA) | | |
+| | Tebal Plat Enclosure: 2.3 mm | | |
+| | IP Enclosure: 34 | | |
+| **6** | **PONDASI (TIDAK disediakan oleh pabrikan)** | | |
+| | Minimum Luas Area: 1500 mm X 1500 mm | | |
+| | Anchor Bolt: M 20 X 600 mm Grade A 36 | | |
+| | Tulang Pedestal: D10-100 | | |
+| | Tulang Poer: D10-125 | | |
+| | Base Plate: Panjang 940 mm, Lebar 940 mm, Tinggi 5 mm Grade A 36 | | |
+| | Pipa Jalur Kabel: 4 Inch | | |
+| | Dimensi Pedestal: Panjang 1040 mm, Lebar 1040mm, Tinggi 600 mm | | |
+| | Dimensi Pile Cap: Panjang 1500 mm, Lebar 1500 mm, Tinggi 400 mm | | |
+| | Bore Pile: d200 mm, 12000 mm | | |
+| | Mutu Beton: K 300 | | |
+| | Tekanan Konus qo: 20 Kg/cm2 | | |
+

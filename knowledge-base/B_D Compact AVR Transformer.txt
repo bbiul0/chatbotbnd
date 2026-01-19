@@ -1,0 +1,97 @@
+# PRODUK B&D: COMPACT AVR TRANSFORMER
+
+CERTIFICATIONS & STANDARDS
+SMK3
+TÜV Rheinland CERTIFIED
+Management System: ISO 9001:2015, ISO 14001:2015, ISO 45001:2018
+www.tuv.com ID 9105063643
+
+PRODUCT DESCRIPTION
+Compact AVR Transformer
+It is a package solution consisting of AVR Transformer, MV switchgear and LV feeder, specially-designed to be installed in electrical network with unstable input voltage to be converted into stable output voltage. Equipped with OLTC (On Load Tap Changer) as a device for on load tapping movement and an AVR unit that will enable this transformer to operate automatically.
+
+COMPONENTS
+Part of Compact AVR Transformer
+1. Incoming Cubicle (Customer Side)
+2. Outgoing Cubicle (Customer Side)
+3. AVR Transformer
+4. Lightning Protection
+5. Air Conditioner
+6. "B&D Transformer" Logo
+7. Door of Cubicle Access
+8. Fire Protection (APAR)
+9. Rating and Diagram Plate
+10. Incoming Cubicle (PLN SIDE)
+11. Outgoing Cubicle (PLN SIDE)
+12. Space for spare Cubicle
+13. Lifting Lugs
+14. Foundation (BY Customer)
+15. Hand Hole Cable Access
+16. Hole for Cable Entry
+17. Grounding Terminal (Diagonally Opposite Side)
+
+SPECIFICATION OF AVR TRANSFORMER 5000 KVA
+
+A. GENERAL CHARACTERISTICS
+Design standars: IEC 76
+Transformer type: Oil Filled with conservator
+Service Condition: Outdoor
+Type of oil: Mineral Oil
+Number of phase: 3 Phase
+Frequency: 50 Hz
+
+B. TECHNICAL SPECIFICATION
+Capacity: 5000 KVA
+High Voltage (Secondary): 20-21 kV
+Low Voltage (Primary): 12-20 KV
+Vector Group: YNa0
+Cooling: ONAN
+Temperature Rise:
+- Oil: 60 °C
+- Winding: 65 °C
+No load losses at nominal voltage: 3000 Watts
+Full load losses at nominal tapping: 15000 Watts
+Impedance voltage at nominal tapping: 0-4 %
+Off load current at nominal voltage: 1 %
+Temperature Insulation Class: A
+Noise level at 0.3 m: 68 dB
+On load tapping (on LV/Primary) value: 20kV - 16 x 2.5% (17 tap positions)
+On load tapping (on HV/Secondary) value: 20 kV + 2 x 2.5% (3 tap positions)
+
+C. INSULATION CLASS OF THE WINDINGS
+
+| Parameter | HV | LV |
+| :--- | :--- | :--- |
+| Highest system voltage (kV) | 24 | 24 |
+| Impulse test voltage (kV) | 50 | 50 |
+| Applied test voltage (kV) | 125 | 125 |
+
+D. EFFICIENCY AND VOLTAGE REGULATION
+
+| Power Factor | Efficiency (%) 100% Load | Efficiency (%) 75% Load | Efficiency (%) 50% Load | Efficiency (%) 25% Load | Voltage Regulation (Volt) | Voltage Regulation (%) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Pf 0.8** | 99.55 | 99.61 | 99.66 | 99.61 | 19686.00 | 1.57 |
+| **Pf 1.0** | 99.64 | 99.69 | 99.73 | 99.69 | 19896.00 | 0.52 |
+
+E. LIST OF TEST
+Routine Test:
+- Measurement of the resistance value and checking of polarities  ||Yes
+- Measurement of the ratio on all taps || Yes
+- No load test for measurement of the no load and no load current || Yes
+- Short circuit test for determination of the on load loss and impedance || Yes
+- Applied voltage test || Yes
+- Induced Voltage test || Yes
+
+Type test:
+- Temperature rise test || No
+- Full wave impuls test (1.2/50 us) ||No
+
+*The specification above can be customized according to customer requirement and standard.
+
+PROJECT REFERENCES OF AVR TRANSFORMERS
+
+| Specification | Location / Client |
+| :--- | :--- |
+| **9 MVA** | PLN WS2JB - Sekayu |
+| **21 MVA** | Semen Bima - Jawa Tengah |
+| **35 MVA** | Semen Bima - Jawa Tengah |
